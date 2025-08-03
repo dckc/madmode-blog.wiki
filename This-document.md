@@ -7,3 +7,4 @@ Do not waste them this way.
 Likewise "This report ..." etc.
 
 category: [AntiPattern](https://wiki.c2.com/?AntiPattern)
+tags: [#writing](https://www.madmode.com/search/label/writing/)
